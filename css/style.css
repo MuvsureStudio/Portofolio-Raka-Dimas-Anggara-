@@ -1,0 +1,32 @@
+:root{--bg:#f5faff;--ink:#10263f;--blue:#1565d8;--green:#0c7a55;--mint:#dcf5e9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.7 Figtree,system-ui,sans-serif}
+header{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:14px 6vw;background:#fff;border-bottom:1px solid #d6e6f5}
+a{color:var(--blue)}
+.logo{font-weight:600;text-decoration:none;color:var(--ink)}
+nav{display:flex;gap:18px}
+nav a{text-decoration:none}
+section{max-width:900px;margin:auto;padding:72px 24px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(3rem,12vw,6.5rem);letter-spacing:-.03em;color:var(--blue)}
+h2{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:24px}
+.hero{min-height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:24px}
+.lead{font-size:1.25rem;max-width:36rem}
+.btn{display:inline-block;background:var(--green);color:#fff;padding:11px 22px;border-radius:8px;text-decoration:none;font-weight:600}
+.btn.alt{background:var(--blue)}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.journey{list-style:none;border-left:3px solid var(--green);padding-left:26px}
+.journey li{position:relative;margin-bottom:28px}
+.journey li::before{content:"";position:absolute;left:-35px;top:3px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
+.project{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;background:#fff;padding:24px;border:1px solid #d6e6f5;border-radius:16px}
+.project p{margin:8px 0 14px}
+.preview{display:grid;grid-template-columns:1fr 1fr;gap:12px;background:var(--mint);padding:18px;border-radius:10px;min-height:220px}
+.preview i{background:#fff;border-radius:8px}
+.contact{text-align:center}
+.contact p{margin-bottom:20px}
+footer{text-align:center;padding:24px;border-top:1px solid #d6e6f5}
+.js .reveal{opacity:0;transform:translateY(40px);transition:opacity .7s,transform .7s}
+.js .reveal.show{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}}
+.project+.project{margin-top:24px}
